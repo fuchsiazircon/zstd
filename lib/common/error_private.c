@@ -12,6 +12,15 @@
 
 #include "error_private.h"
 
+#include <stdlib.h>
+
+size_t ZSTD_ERROR(ZSTD_ErrorCode code) {
+    if (code == ZSTD_error_corruption_detected) {
+        abort();
+    }
+    return (size_t)(-code);
+}
+
 const char* ERR_getErrorString(ERR_enum code)
 {
 #ifdef ZSTD_STRIP_ERROR_STRINGS
