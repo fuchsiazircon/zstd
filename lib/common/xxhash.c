@@ -100,8 +100,10 @@
 /* for malloc(), free() */
 #include <stdlib.h>
 #include <stddef.h>     /* size_t */
+#if !defined(ZSTDLIB_STANDALONE)
 static void* XXH_malloc(size_t s) { return malloc(s); }
 static void  XXH_free  (void* p)  { free(p); }
+#endif
 /* for memcpy() */
 #include <string.h>
 static void* XXH_memcpy(void* dest, const void* src, size_t size) { return memcpy(dest,src,size); }
@@ -548,6 +550,8 @@ XXH_PUBLIC_API unsigned long long XXH64 (const void* input, size_t len, unsigned
 *  Advanced Hash Functions
 ****************************************************/
 
+#if !defined(ZSTDLIB_STANDALONE)
+
 XXH_PUBLIC_API XXH32_state_t* XXH32_createState(void)
 {
     return (XXH32_state_t*)XXH_malloc(sizeof(XXH32_state_t));
@@ -567,6 +571,8 @@ XXH_PUBLIC_API XXH_errorcode XXH64_freeState(XXH64_state_t* statePtr)
     XXH_free(statePtr);
     return XXH_OK;
 }
+
+#endif /* !defined(ZSTDLIB_STANDALONE) */
 
 
 /*** Hash feed ***/

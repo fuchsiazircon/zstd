@@ -81,6 +81,7 @@
 
 
 /* Function templates */
+#if !defined(ZSTDLIB_STANDALONE)
 FSE_DTable* FSE_createDTable (unsigned tableLog)
 {
     if (tableLog > FSE_TABLELOG_ABSOLUTE_MAX) tableLog = FSE_TABLELOG_ABSOLUTE_MAX;
@@ -91,6 +92,7 @@ void FSE_freeDTable (FSE_DTable* dt)
 {
     free(dt);
 }
+#endif /* !defined(ZSTDLIB_STANDALONE) */
 
 size_t FSE_buildDTable(FSE_DTable* dt, const short* normalizedCounter, unsigned maxSymbolValue, unsigned tableLog)
 {
