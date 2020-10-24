@@ -1,0 +1,12 @@
+Name: zstd
+URL: https://github.com/facebook/zstd
+License: BSD
+License File: LICENSE
+
+C library for fast lossless compression.
+
+Local Modifications:
+Deleted:
+* COPYING                We are able to select, at our option, either GPLv2 
+                         or BSD. We have selected the BSD license.
+* contrib/linux-kernel/* We don't use this directory.
