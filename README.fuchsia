@@ -1,0 +1,11 @@
+Name: zstd
+URL: https://github.com/facebook/zstd
+License: BSD
+License File: LICENSE
+
+Javascript library for manipulating documents based on data.
+
+Local Modifications:
+Deleted:
+* COPYING       We are able to select, at our option either GPLv2 or BSD.
+* contrib/linux-kernel/*
