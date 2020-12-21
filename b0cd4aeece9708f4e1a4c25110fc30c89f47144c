@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "311107a0_033523d0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5235
+      },
+      "writtenOn": "2020-12-21T21:58:52Z",
+      "side": 1,
+      "message": "This repo was previously a direct upstream mirror, and then people casually re-forked it.\nWe need to unfork it and get back to a proper direct upstream mirror, rather than compound the problem.  That will entail working with the authors of the two forking changes to figure out what the right clean resolution is to get us unforked.  We should also keep track of this case and like problems in our general planning to improve our tracking and integration of third-party repositories, so we can build ways to prevent casual re-forking like this from happening again.",
+      "revId": "b0cd4aeece9708f4e1a4c25110fc30c89f47144c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
