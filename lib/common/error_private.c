@@ -18,7 +18,7 @@ const char* ERR_getErrorString(ERR_enum code)
     (void)code;
     return "Error strings stripped";
 #else
-    static const char* const notErrorCode = "Unspecified error code";
+    static const char notErrorCode[] = "Unspecified error code";
     switch( code )
     {
     case PREFIX(no_error): return "No error detected";
