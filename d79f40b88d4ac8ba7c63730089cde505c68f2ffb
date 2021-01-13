@@ -16,6 +16,24 @@
       "message": "We want to unfork zstd again and go back to using it verbatim, not make more local changes.\nuserboot simply needs to use sufficient optimization to avoid these issues as it always has done.",
       "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ae71692_35fed29d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2021-01-13T23:58:05Z",
+      "side": 1,
+      "message": "Petr opened the bug claiming that we used to build this binary with optimizations disabled just fine, and that we should still support this use case, even if that\u0027s not the default.\n\nAre you suggesting we should close the bug as WontFix and forget about this patch?\nPetr? What\u0027s your opinion on this?",
+      "parentUuid": "c213f6f9_c477a638",
+      "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
