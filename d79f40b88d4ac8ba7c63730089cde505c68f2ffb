@@ -52,6 +52,24 @@
       "parentUuid": "9ae71692_35fed29d",
       "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "853d71a9_bcd7a189",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5235
+      },
+      "writtenOn": "2021-01-14T00:44:36Z",
+      "side": 1,
+      "message": "I\u0027m pretty sure we have never built userboot any way but -O2.  There may have been confusion due to changes elsewhere that made the logic userboot uses to ensure it has the right optimization settings stop working in places where it seemed to have worked before.\n\nI don\u0027t think it\u0027s worth investing any effort in making it work other ways.\nOther longer-term plans will make the issue moot anyway, and the current style of userboot build is so specialized that it\u0027s not really worthwhile to try to make it work any way but the one way that works in production.\n\nAll I think we should do on the subject is make sure the build rules for userboot to reset the optimization in its special toolchain always work right.",
+      "parentUuid": "9ae71692_35fed29d",
+      "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
