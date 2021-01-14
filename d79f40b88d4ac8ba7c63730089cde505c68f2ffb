@@ -34,6 +34,24 @@
       "parentUuid": "c213f6f9_c477a638",
       "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a62ea68_5b94c6eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2021-01-14T00:43:31Z",
+      "side": 1,
+      "message": "We used optimize_none globally, but we always had exclusions for certain libraries which need to optimized, including zstd, see https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/zircon/third_party/ulib/zstd/BUILD.zircon.gn#117.\n\nLooking at that file, I thought that it would be sufficient to just remove the check at https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/zircon/third_party/ulib/zstd/BUILD.zircon.gn#111, but when I tried that I\u0027m getting an error because default_optimize isn\u0027t in the list of configs for that target.",
+      "parentUuid": "9ae71692_35fed29d",
+      "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
