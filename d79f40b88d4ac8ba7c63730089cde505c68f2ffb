@@ -70,6 +70,24 @@
       "parentUuid": "9ae71692_35fed29d",
       "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f1f0478_a28c4c7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37018
+      },
+      "writtenOn": "2021-01-14T02:14:36Z",
+      "side": 1,
+      "message": "That makes sense. If everybody\u0027s ok with that, I will copy the information here to the bug entry before closing it. I will also update the build rules to ensure //build/config/zircon:optimize_profile defaults to //build/config:optimize_default (it currently uses -O1, for reasons I don\u0027t remember), which will match the original Zircon build behaviour for it.\n\nThoughts?",
+      "parentUuid": "853d71a9_bcd7a189",
+      "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
