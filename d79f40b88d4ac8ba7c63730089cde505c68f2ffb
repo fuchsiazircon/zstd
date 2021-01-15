@@ -88,6 +88,24 @@
       "parentUuid": "853d71a9_bcd7a189",
       "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18bb8aa2_fa35eb75",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5235
+      },
+      "writtenOn": "2021-01-15T02:00:56Z",
+      "side": 1,
+      "message": "That is not the change I would recommend and it is not consistent with the previous approach to this issue.  I don\u0027t think we want optimize_profile to mean anything different in general in Zircon toolchains than it means in non-Zircon toolchains.  I believe we tried to keep these consistent when we introduced the `optimize` build argument, aside from the default value for that build argument.  I\u0027m not really sure about the history there any more, but now certainly we should not introduce more divergence into what configs with the same or similar names mean to different parts of the build.  Instead we should converge them wherever we can.\n\nThe reasons for our choice of -O switch to use for optimize_profile have to do with details of the compiler behavior when using the particular instrumentation, and that\u0027s something that Petr maintains directly as appropriate based on changes in the compiler over time.  I think it\u0027s best to leave those judgments and settings to the compiler team.\n\nThe userboot environment definition in //zircon/kernel/lib/userabi/userboot/BUILD.gn overrides the `optimize` setting using `toolchain_args`.  That is the only place I think any special handling for this issue ought to be required.  It might be simplest to make it unconditionally override `optimize` rather than matching known-problematic settings, since that has to be kept up to date to match `\"profile\"` and the like.  I think the reason it\u0027s as it is now is so that we could try other things like `optimize\u003d\"size\"` and `optimize\u003d\"speed\"` and have those affect userboot too unless we discovered a specific problem with them as we have for \"none\" and \"debug\" (and I guess now \"profile\") modes.  So it would be my preference to just change the code that now says `optimize \u003d\u003d \"none\" || optimize \u003d\u003d \"debug\"` to just add `|| optimize \u003d\u003d \"profile\"` so that if other modes have issues in userboot then we find out about them and I can decide how to address each case as it arises.\n\nNote that regardless this is an issue we don\u0027t expect to have forever, though there isn\u0027t a specific timeline for the work that would be make it moot yet.  So we don\u0027t have to be too long-term in our thinking about how to maintain this.  Eventually it will just get vastly easier when userboot becomes much normal in its build requirements, but that\u0027s a long chain of dependencies away.",
+      "parentUuid": "8f1f0478_a28c4c7d",
+      "revId": "d79f40b88d4ac8ba7c63730089cde505c68f2ffb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
