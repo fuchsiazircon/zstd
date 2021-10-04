@@ -16,6 +16,24 @@
       "message": "Looks like we don\u0027t roll zstd very often. Should we remove -Werror from zstd instead?",
       "revId": "023be74169ff11ed3c2023e9099ceb7b1fd4ac60",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0393bb2e_2d972916",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2021-10-04T18:59:23Z",
+      "side": 1,
+      "message": "Based off the git log in third_party/zstd, it looks like we\u0027re more inclined to roll than make direct changes. Perhaps we should instead disable the warning in zstd, then followup and see if the next roll has the fix for this?",
+      "parentUuid": "cd5ced4d_35487878",
+      "revId": "023be74169ff11ed3c2023e9099ceb7b1fd4ac60",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
