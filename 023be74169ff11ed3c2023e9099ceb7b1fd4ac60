@@ -34,6 +34,24 @@
       "parentUuid": "cd5ced4d_35487878",
       "revId": "023be74169ff11ed3c2023e9099ceb7b1fd4ac60",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "003a93fe_d00e5967",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2021-10-04T19:08:18Z",
+      "side": 1,
+      "message": "Agreed, we\u0027ve been avoiding changes to zstd so I\u0027d prefer to disable the warning instead.",
+      "parentUuid": "0393bb2e_2d972916",
+      "revId": "023be74169ff11ed3c2023e9099ceb7b1fd4ac60",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
